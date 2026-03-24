@@ -1,22 +1,23 @@
-# About Us
+# About Yogyakarta Community
 
-Welcome to **[Your City Name]** community on city.page.
+Welcome to **Yogyakarta** on kotakota — a community platform for residents of Yogyakarta, Indonesia.
 
-This is a place where residents can share information, discuss local issues,
-and discover businesses in the area.
+This is a place where warga Jogja can share information, discuss local issues,
+and discover businesses around the city.
 
 ## What you can do here
 
 - Post announcements and local news
 - Ask questions to your neighbors
-- Report community issues
+- Report community issues anonymously (whistleblow)
 - Discover local businesses and services
+- Post lost & found items
 
 ## Who runs this?
 
 This community is managed by local volunteers. We are not affiliated with
-the local government unless stated otherwise.
+the Yogyakarta city government unless stated otherwise.
 
 ---
 
-*Powered by [city.page](https://city.page) — open source local community platform.*
+*Powered by [kotakota](https://kotakota.base.my.id) — open source local community platform.*

@@ -1,17 +1,17 @@
-# Contact Us
+# Contact
 
-Have questions, reports, or want to get involved?
+Have questions, suggestions, or want to report an issue?
 
 ## General inquiries
 
-Email us at: **admin@example.com**
+Email us at: **kotakota.developer@gmail.com**
 
 ## Report abuse or spam
 
-If you see a post or comment that violates community rules, please report it by:
+If you see a post or comment that violates community rules:
 
-1. Clicking the post
-2. Emailing us with the post link
+1. Click the post
+2. Email us with the post link
 
 We aim to respond within 24 hours.
 
@@ -19,6 +19,10 @@ We aim to respond within 24 hours.
 
 [Register an account](/register) and add your business to the directory.
 
+## Anonymous Reports
+
+You can post anonymously using the **whistleblow** category — your identity will never be shared publicly.
+
 ## Found a bug?
 
-Report it on our [GitHub repository](https://github.com/citypage/city.page/issues).
+Report it on our [GitHub repository](https://github.com/kotakotadev/kota-kota/issues).

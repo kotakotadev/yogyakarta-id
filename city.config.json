@@ -1,8 +1,8 @@
 {
-  "name": "Your City Name",
+  "name": "Yogyakarta",
   "country_code": "ID",
   "theme": {
-    "primary": "#2563eb",
+    "primary": "#1d4ed8",
     "logo_url": ""
   },
   "categories": [
@@ -10,16 +10,31 @@
     "announcement",
     "question",
     "complaint",
-    "for-sale"
+    "for-sale",
+    "whistleblow",
+    "lost-found"
   ],
   "districts": [
-    "District 1",
-    "District 2"
+    "Danurejan",
+    "Gedongtengen",
+    "Gondokusuman",
+    "Gondomanan",
+    "Jetis",
+    "Keraton",
+    "Kotagede",
+    "Kraton",
+    "Mantrijeron",
+    "Mergangsan",
+    "Ngampilan",
+    "Pakualaman",
+    "Tegalrejo",
+    "Umbulharjo",
+    "Wirobrajan"
   ],
   "nav": [
     { "label": "About", "path": "/about" },
     { "label": "Contact", "path": "/contact" },
     { "label": "Rules", "path": "/rules" }
   ],
-  "contact_email": "admin@example.com"
+  "contact_email": "kotakota.developer@gmail.com"
 }
